@@ -63,8 +63,8 @@ You can also trigger an update manually anytime from GitHub → **Actions** → 
 Requires **Node.js 20+** (zero `npm install` needed — no external dependencies!).
 
 ```bash
-git clone https://github.com/<your-github-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/sundarponnuru-boop/ai-pulse.git
+cd ai-pulse
 npm start
 ```
 
@@ -146,9 +146,9 @@ ai-pulse/
 
 1. Push this repository to GitHub with default branch `main`.
 2. Go to **Settings → Pages**.
-3. Under **Build and deployment → Source**, choose **GitHub Actions**.
+3. Under **Build and deployment → Source**, choose **Deploy from a branch**, select **`gh-pages`** and **`/ (root)`**, and click **Save**.
 4. Open the **Actions** tab, select **Update AI News & Deploy to GitHub Pages**, and click **Run workflow**.
-5. Wait ~30 seconds — your live mobile-ready URL appears right on the Pages settings page and inside the workflow summary!
+5. Wait ~30 seconds — your live mobile-ready URL (`https://sundarponnuru-boop.github.io/ai-pulse/`) updates automatically every 30 minutes!
 
 ---
 
