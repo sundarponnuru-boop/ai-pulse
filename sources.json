@@ -1,0 +1,88 @@
+{
+  "refreshMinutes": 15,
+  "maxItemsPerSource": 18,
+  "maxTotalItems": 120,
+  "retentionDays": 14,
+  "sources": [
+    {
+      "id": "marktechpost",
+      "name": "MarkTechPost",
+      "type": "rss",
+      "url": "https://www.marktechpost.com/feed/",
+      "defaultCategory": "Models",
+      "enabled": true
+    },
+    {
+      "id": "hf-trending-models",
+      "name": "Hugging Face Models",
+      "type": "hf-models",
+      "url": "https://huggingface.co/api/trending?type=model&limit=12",
+      "defaultCategory": "Models",
+      "enabled": true
+    },
+    {
+      "id": "testingcatalog",
+      "name": "TestingCatalog",
+      "type": "rss",
+      "url": "https://www.testingcatalog.com/rss/",
+      "defaultCategory": "Agents",
+      "enabled": true
+    },
+    {
+      "id": "analytics-india-mag",
+      "name": "Analytics India Mag",
+      "type": "rss",
+      "url": "https://analyticsindiamag.com/ai-news/feed/",
+      "defaultCategory": "Industry",
+      "enabled": true
+    },
+    {
+      "id": "hf-daily-papers",
+      "name": "Hugging Face Papers",
+      "type": "hf-papers",
+      "url": "https://huggingface.co/api/daily_papers?limit=12",
+      "defaultCategory": "Research",
+      "enabled": true
+    },
+    {
+      "id": "the-verge-ai",
+      "name": "The Verge AI",
+      "type": "atom",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "defaultCategory": "Industry",
+      "enabled": true
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "type": "rss",
+      "url": "https://openai.com/news/rss.xml",
+      "defaultCategory": "Models",
+      "enabled": true
+    },
+    {
+      "id": "mit-tech-review-ai",
+      "name": "MIT Tech Review",
+      "type": "rss",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "defaultCategory": "Research",
+      "enabled": true
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "type": "atom",
+      "url": "https://simonwillison.net/atom/everything/",
+      "defaultCategory": "Engineering",
+      "enabled": true
+    },
+    {
+      "id": "hacker-news-ai",
+      "name": "Hacker News",
+      "type": "hn-ai",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI&tags=story&numericFilters=points%3E35&hitsPerPage=15",
+      "defaultCategory": "Engineering",
+      "enabled": true
+    }
+  ]
+}

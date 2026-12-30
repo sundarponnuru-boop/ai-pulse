@@ -1,0 +1,15 @@
+{
+  "name": "ai-pulse",
+  "version": "1.0.0",
+  "description": "Lightweight, zero-dependency, auto-updating AI news tracker that fetches live releases, models, papers, and key technical details.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "node scripts/build-static.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
