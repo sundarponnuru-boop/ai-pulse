@@ -1,0 +1,156 @@
+{
+  "mode": "static",
+  "refreshMinutes": 15,
+  "sources": [
+    {
+      "id": "marktechpost",
+      "name": "MarkTechPost",
+      "type": "rss",
+      "url": "https://www.marktechpost.com/feed/",
+      "defaultCategory": "Models",
+      "enabled": true,
+      "health": {
+        "ok": true,
+        "count": 10,
+        "latencyMs": 185,
+        "fetchedAt": "2027-01-02T17:29:18.575Z",
+        "error": null
+      }
+    },
+    {
+      "id": "hf-trending-models",
+      "name": "Hugging Face Models",
+      "type": "hf-models",
+      "url": "https://huggingface.co/api/trending?type=model&limit=12",
+      "defaultCategory": "Models",
+      "enabled": true,
+      "health": {
+        "ok": true,
+        "count": 12,
+        "latencyMs": 297,
+        "fetchedAt": "2027-01-02T17:29:18.714Z",
+        "error": null
+      }
+    },
+    {
+      "id": "testingcatalog",
+      "name": "TestingCatalog",
+      "type": "rss",
+      "url": "https://www.testingcatalog.com/rss/",
+      "defaultCategory": "Agents",
+      "enabled": true,
+      "health": {
+        "ok": true,
+        "count": 18,
+        "latencyMs": 184,
+        "fetchedAt": "2027-01-02T17:29:18.602Z",
+        "error": null
+      }
+    },
+    {
+      "id": "analytics-india-mag",
+      "name": "Analytics India Mag",
+      "type": "rss",
+      "url": "https://analyticsindiamag.com/ai-news/feed/",
+      "defaultCategory": "Industry",
+      "enabled": true,
+      "health": {
+        "ok": true,
+        "count": 18,
+        "latencyMs": 1287,
+        "fetchedAt": "2027-01-02T17:29:19.705Z",
+        "error": null
+      }
+    },
+    {
+      "id": "hf-daily-papers",
+      "name": "Hugging Face Papers",
+      "type": "hf-papers",
+      "url": "https://huggingface.co/api/daily_papers?limit=12",
+      "defaultCategory": "Research",
+      "enabled": true,
+      "health": {
+        "ok": true,
+        "count": 12,
+        "latencyMs": 186,
+        "fetchedAt": "2027-01-02T17:29:18.605Z",
+        "error": null
+      }
+    },
+    {
+      "id": "the-verge-ai",
+      "name": "The Verge AI",
+      "type": "atom",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "defaultCategory": "Industry",
+      "enabled": true,
+      "health": {
+        "ok": true,
+        "count": 10,
+        "latencyMs": 179,
+        "fetchedAt": "2027-01-02T17:29:18.599Z",
+        "error": null
+      }
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "type": "rss",
+      "url": "https://openai.com/news/rss.xml",
+      "defaultCategory": "Models",
+      "enabled": true,
+      "health": {
+        "ok": true,
+        "count": 18,
+        "latencyMs": 260,
+        "fetchedAt": "2027-01-02T17:29:18.680Z",
+        "error": null
+      }
+    },
+    {
+      "id": "mit-tech-review-ai",
+      "name": "MIT Tech Review",
+      "type": "rss",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "defaultCategory": "Research",
+      "enabled": true,
+      "health": {
+        "ok": true,
+        "count": 10,
+        "latencyMs": 257,
+        "fetchedAt": "2027-01-02T17:29:18.678Z",
+        "error": null
+      }
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "type": "atom",
+      "url": "https://simonwillison.net/atom/everything/",
+      "defaultCategory": "Engineering",
+      "enabled": true,
+      "health": {
+        "ok": true,
+        "count": 18,
+        "latencyMs": 246,
+        "fetchedAt": "2027-01-02T17:29:18.667Z",
+        "error": null
+      }
+    },
+    {
+      "id": "hacker-news-ai",
+      "name": "Hacker News",
+      "type": "hn-ai",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=AI&tags=story&numericFilters=points%3E35&hitsPerPage=15",
+      "defaultCategory": "Engineering",
+      "enabled": true,
+      "health": {
+        "ok": true,
+        "count": 15,
+        "latencyMs": 517,
+        "fetchedAt": "2027-01-02T17:29:18.939Z",
+        "error": null
+      }
+    }
+  ]
+}
